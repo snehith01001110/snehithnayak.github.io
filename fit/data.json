@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:41:53+00:00",
+"updated": "2026-12-10T04:39:34+00:00",
 "units": "statute_us",
 "v": 2,
 "days": {
@@ -300,7 +300,7 @@
 "2026-12-06": {"steps":3484,"rhr":48,"stress":42,"bb":51,"im":0,"kcal":214,"floors":0.0,"dist":3044,"sleep":5.4,"sleepScore":54,"hrv":54},
 "2026-12-07": {"rhr":43,"stress":36,"bb":81,"im":0,"kcal":444,"floors":11.7,"steps":9229,"dist":8020,"sleep":6.37,"sleepScore":85,"hrv":76},
 "2026-12-08": {"rhr":44,"stress":38,"bb":80,"im":0,"kcal":366,"floors":7.2,"steps":8730,"dist":7600,"sleep":6.78,"sleepScore":79,"hrv":69},
-"2026-12-09": {"rhr":49,"stress":16,"bb":30,"im":0,"kcal":0,"floors":0.0}
+"2026-12-09": {"rhr":45,"stress":41,"bb":84,"im":0,"kcal":569,"floors":6.0,"steps":7770,"dist":6752,"sleep":6.73,"sleepScore":77,"hrv":77}
 },
 "activities": [
 {"id":25305706540,"d":"2026-12-05","tm":"17:58","t":"walking","m":1735,"s":1816,"hr":102,"mx":121,"kcal":171,"el":6,"st":2076,"te":0.7,"ate":0.0,"load":5,"lbl":"RECOVERY","z":[1170,41,0,0,0],"bb":-6},
