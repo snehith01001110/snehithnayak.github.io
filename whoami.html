@@ -749,12 +749,37 @@
 
       <div class="log-entry">
         <div class="log-meta">
+          <span class="log-date">Dec 2026</span>
+          <span class="log-type">game</span>
+        </div>
+        <div class="log-body">
+          <h3 class="log-title">Ragbots &mdash; a party brawler with phones as controllers</h3>
+          <p class="log-desc">A 3D physics brawler for up to four players. The Mac runs the game on the TV, and friends join by scanning a QR code that turns their phone into a controller in the browser, with nothing to install. Wobbly plush monsters punch, grab and throw each other off floating arenas across ten maps, with swords, foam blasters, and bots to fill empty spots. Built in Godot with Jolt physics; the models are assembled in code and the music is synthesized at startup, so there are no art or audio files.</p>
+        </div>
+      </div>
+
+      <div class="log-entry">
+        <div class="log-meta">
+          <span class="log-date">Dec 2026</span>
+          <span class="log-type">audio</span>
+        </div>
+        <div class="log-body">
+          <h3 class="log-title">Tempo &mdash; an automatic DJ</h3>
+          <p class="log-desc">Point it at a folder of music and it works out the beats, key, loudness and structure of every track, picks an order, and mixes the set live. A planner decides what plays next and how to get there, then compiles that into a timeline of beat-matched clips, EQ moves and effects. The same Rust engine plays that timeline through the speakers or renders it to a file, so mixes can be tested automatically. It runs on one Apple Silicon Mac, with a console in the browser for steering the set.</p>
+          <div class="p-links">
+            <a href="https://github.com/snehith01001110/tempo" target="_blank" rel="noopener">github</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="log-entry">
+        <div class="log-meta">
           <span class="log-date">Nov 2026</span>
           <span class="log-type">dashboard</span>
         </div>
         <div class="log-body">
           <h3 class="log-title">Fit &mdash; my Garmin data, live</h3>
-          <p class="log-desc">A dashboard for everything my watch records, styled after a brokerage app. A GitHub Action pulls from Garmin Connect every hour and commits one JSON file; a static page turns it into a <em>Today</em> view (a recovery verdict from last night&rsquo;s sleep, HRV, resting heart rate and Body Battery), charts coloured by whether each day was good or rough, patterns from my own history, and a training calendar with heart-rate zones for every workout. No server, no database. The numbers below are live.</p>
+          <p class="log-desc">A dashboard for everything my watch records, styled after a brokerage app. A GitHub Action pulls from Garmin Connect twice an hour and commits one JSON file; a static page turns it into a <em>Today</em> view (a recovery verdict from last night&rsquo;s sleep, HRV, resting heart rate and Body Battery), charts coloured by whether each day was good or rough, patterns from my own history, and a training calendar with heart-rate zones for every workout. No server, no database. The numbers below are live.</p>
           <div class="live-stats" id="fitLive" hidden></div>
           <div class="p-links">
             <a href="/fit/" target="_blank" rel="noopener">launch</a>
@@ -766,13 +791,16 @@
       <div class="log-entry">
         <div class="log-meta">
           <span class="log-date">Sep 2026</span>
-          <span class="log-type">game</span>
+          <span class="log-type">games</span>
         </div>
         <div class="log-body">
-          <h3 class="log-title">TigerMonkey &mdash; a tiny browser table for cards and dice</h3>
-          <p class="log-desc">A clean, responsive home for Cabo, Yaniv, Golf Solitaire, and a 3D dice roller. Cabo and Yaniv include computer opponents and private two-player rooms backed by Cloudflare Durable Objects, with hidden cards kept off the other player&rsquo;s client. The table supports touch and keyboard controls, animated card movement, light and dark themes, and phones without giving up the roomy desktop layout. The dice roller builds and tumbles numbered 3D bodies from 4 to 200 sides, complete with wall collisions and repeat throws.</p>
+          <h3 class="log-title">TigerMonkey &mdash; browser games, paintings and a live train map</h3>
+          <p class="log-desc">It started as a table for cards and dice: Cabo, Yaniv, Scopa, Golf Solitaire, and a 3D dice roller that goes up to 200 sides. The first three have computer opponents and private two-player rooms on Cloudflare Durable Objects, with hidden cards kept off the other player&rsquo;s client. Since then it has picked up <em>Transit</em>, a live 3D map of Bay Area trains and ferries lit by the real sun and current weather; a gallery of 19 paintings you can zoom into down to the brushstrokes; and <em>Fleck</em>, a daily game about finding five fragments of one painting, each closer than the last.</p>
           <div class="p-links">
             <a href="https://tigermonkey.com/" target="_blank" rel="noopener">launch</a>
+            <a href="https://tigermonkey.com/transit/" target="_blank" rel="noopener">transit</a>
+            <a href="https://tigermonkey.com/art/" target="_blank" rel="noopener">paintings</a>
+            <a href="https://tigermonkey.com/art/daily/" target="_blank" rel="noopener">fleck</a>
             <a href="https://github.com/snehith01001110/tigermonkey" target="_blank" rel="noopener">github</a>
           </div>
         </div>
