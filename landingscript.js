@@ -9,8 +9,10 @@ let mouseY = 0
 let windowHalfX = window.innerWidth / 2
 let windowHalfY = window.innerHeight / 2
 
-init()
-animate()
+if (window.THREE && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  init()
+  animate()
+}
 
 function init () {
   camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 5, 2000)
@@ -52,7 +54,7 @@ function init () {
   renderer.setSize(window.innerWidth, window.innerHeight)
   document.body.appendChild(renderer.domElement)
 
-  document.body.style.touchAction = 'none'
+  renderer.domElement.setAttribute('aria-hidden', 'true')
   document.body.addEventListener('pointermove', onPointerMove)
   window.addEventListener('resize', onWindowResize)
 }
