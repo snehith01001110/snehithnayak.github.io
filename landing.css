@@ -13,14 +13,19 @@ body {
 
 main {
     grid-row: 2;
+    display: grid;
+    justify-items: center;
+    gap: clamp(1.75rem, 4vw, 3rem);
     text-shadow: 0 0 4px #000, 0 0 10px #000;
-    padding: 24px 16px;
+    padding: clamp(2rem, 7vh, 5rem) clamp(1.5rem, 6vw, 5rem);
 }
 
 h1 {
     font-size: clamp(22px, 4vw, 30px);
     margin: 0;
 }
+
+main p { margin: 0; }
 
 main a { color: inherit; }
 
@@ -29,9 +34,9 @@ nav {
     align-self: end;
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: clamp(0.875rem, 2vw, 1.5rem);
     flex-wrap: wrap;
-    padding: 0 8px min(50px, 6vh);
+    padding: 0 1.5rem clamp(1.5rem, 8vh, 5.5rem);
     line-height: normal;
 }
 
