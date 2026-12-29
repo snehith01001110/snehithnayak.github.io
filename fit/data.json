@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T19:05:51+00:00",
+"updated": "2026-12-29T02:26:27+00:00",
 "units": "statute_us",
 "v": 2,
 "days": {
@@ -319,7 +319,7 @@
 "2026-12-25": {"steps":6327,"rhr":45,"stress":31,"bb":73,"im":32,"kcal":324,"floors":7.8,"dist":5602,"sleep":5.43,"sleepScore":61,"hrv":73,"vo2":44.0},
 "2026-12-26": {"steps":5043,"rhr":42,"stress":37,"bb":90,"im":0,"kcal":256,"floors":2.1,"dist":4382,"sleep":4.88,"sleepScore":72,"hrv":82},
 "2026-12-27": {"steps":10298,"rhr":41,"stress":38,"bb":76,"im":0,"kcal":436,"floors":5.0,"dist":8963,"sleep":5.02,"sleepScore":70,"hrv":89},
-"2026-12-28": {"steps":922,"rhr":48,"stress":22,"bb":49,"im":0,"kcal":13,"floors":0.0,"dist":801,"sleep":3.28,"sleepScore":41,"hrv":66}
+"2026-12-28": {"steps":3561,"rhr":44,"stress":36,"bb":57,"im":0,"kcal":257,"floors":1.1,"dist":3095,"sleep":3.28,"sleepScore":41,"hrv":66}
 },
 "activities": [
 {"id":25505142401,"d":"2026-12-25","tm":"13:29","t":"walking","m":2805,"s":1912,"hr":118,"mx":133,"kcal":236,"el":22,"st":3102,"te":1.7,"ate":0.0,"load":13,"lbl":"AEROBIC_BASE","z":[926,986,0,0,0],"bb":-5},
